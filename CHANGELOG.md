@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.2 - 2026-12-15
+
+### Added
+
+- AI procurement rule pack example
+  (`examples/ai-procurement.config.json`): fingerprint rules for AI models
+  and platforms, computing capacity, AI teaching and micro-major services,
+  smart-campus applications, and award notices, with common false-positive
+  exclusions.
+- Ecosystem guide (`docs/ai-procurement-monitoring.md`) explaining how
+  universities procure AI platforms, computing, and teaching services
+  through fragmented public notices, and how to track them responsibly.
+
 ## 0.2.1 - 2026-12-15
 
 ### Added

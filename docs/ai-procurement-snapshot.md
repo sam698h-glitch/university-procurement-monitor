@@ -90,6 +90,37 @@ projects; frequency is in smaller platform, teaching, and GPU purchases.
   inference/training system, budget 186.94 万元.
 - Tongji University, campus AI agent applications, budget 53.4 万元.
 
+## Content and major-direction purchases
+
+A third wave looked specifically at content and discipline direction:
+knowledge graphs, smart courses, digital textbooks, and vertical
+(major-specific) models. Eleven further notices total 929.45 万元
+(median 47.5 万元）:
+
+- Knowledge graphs / AI courses: Tongji AI course-group knowledge graph
+  30 万元； Changsha University of Science & Technology knowledge graph +
+  AI teaching assistant 146.6 万元； Lanzhou University of Technology
+  5-course knowledge graph 47.5 万元； Kunming Medical University clinical
+  course-group knowledge graph 105 万元； Beijing Technology and Business
+  University business AI course knowledge graph 123.6 万元； Harbin
+  University of Commerce AI course 16.4 万元.
+- Vertical models by major: Hubei Open University vocational-education
+  vertical model budget 195 万元； Henan Jiaotong Polytechnic automotive
+  vertical model budget 220 万元； Jiangsu Nursing (nursing + medical
+  laboratory) and Nanjing Information (communications) appear in earlier
+  waves.
+- Course content services: Southwest Jiaotong AI-major international
+  course service 9.6 万元； Xidian AI+ lab smart course 28.75 万元；
+  digital textbook 7 万元.
+
+Directions seen: nursing/medical laboratory, automotive, communications,
+business, clinical medicine, forensic medicine, human resources, digital
+media, cross-border e-commerce. Reported unit prices are falling fast:
+knowledge graphs list at 10–15 万元 per course, with recent caps at
+1–3 万元 per course per year. Content is the most fragmented category —
+many small, discipline-specific purchases — which is why the rule pack
+now has a dedicated `ai-content-major` rule.
+
 ## Limitations
 
 Search-engine samples over-represent notices that are indexed and amounts

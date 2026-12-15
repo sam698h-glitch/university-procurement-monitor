@@ -1,105 +1,124 @@
 {
-    "request_delay_seconds": 2,
-    "respect_robots": true,
-    "rules": [
-        {
-            "exclude_any": [
-                "\u6a21\u578b\u98de\u673a",
-                "\u5efa\u7b51\u6a21\u578b",
-                "\u6c99\u76d8\u6a21\u578b",
-                "\u6559\u5b66\u6a21\u578b"
-            ],
-            "id": "ai-model-platform",
-            "include_all": [],
-            "include_any": [
-                "\u5927\u6a21\u578b",
-                "\u5927\u8bed\u8a00\u6a21\u578b",
-                "\u751f\u6210\u5f0f\u4eba\u5de5\u667a\u80fd",
-                "AIGC",
-                "\u667a\u80fd\u4f53\u5e73\u53f0",
-                "AI \u5e73\u53f0",
-                "\u4eba\u5de5\u667a\u80fd\u5e73\u53f0",
-                "\u6a21\u578b\u670d\u52a1",
-                "\u63a8\u7406\u670d\u52a1"
-            ],
-            "label": "AI \u6a21\u578b\u4e0e\u5e73\u53f0",
-            "weight": 12
-        },
-        {
-            "exclude_any": [],
-            "id": "ai-computing",
-            "include_all": [],
-            "include_any": [
-                "\u7b97\u529b",
-                "GPU \u670d\u52a1\u5668",
-                "\u667a\u7b97\u4e2d\u5fc3",
-                "\u667a\u80fd\u8ba1\u7b97\u4e2d\u5fc3",
-                "\u7b97\u529b\u79df\u8d41",
-                "\u4e91\u7b97\u529b"
-            ],
-            "label": "AI \u7b97\u529b\u4e0e\u57fa\u7840\u8bbe\u65bd",
-            "weight": 10
-        },
-        {
-            "exclude_any": [],
-            "id": "ai-teaching-service",
-            "include_all": [],
-            "include_any": [
-                "AI \u6559\u5b66",
-                "\u4eba\u5de5\u667a\u80fd\u6559\u5b66",
-                "AI \u901a\u8bc6",
-                "\u5fae\u4e13\u4e1a",
-                "AI \u8bfe\u7a0b",
-                "\u4eba\u5de5\u667a\u80fd\u8bfe\u7a0b",
-                "AI \u5b9e\u8bad",
-                "\u667a\u80fd\u52a9\u6559"
-            ],
-            "label": "AI \u6559\u5b66\u4e0e\u5fae\u4e13\u4e1a\u670d\u52a1",
-            "weight": 10
-        },
-        {
-            "exclude_any": [
-                "\u98df\u5802",
-                "\u7269\u4e1a",
-                "\u7eff\u5316",
-                "\u5b89\u4fdd"
-            ],
-            "id": "ai-smart-campus",
-            "include_all": [],
-            "include_any": [
-                "\u667a\u6167\u6821\u56ed",
-                "\u667a\u80fd\u95ee\u7b54",
-                "\u77e5\u8bc6\u5e93\u95ee\u7b54",
-                "\u6570\u5b57\u4eba",
-                "\u667a\u80fd\u5ba2\u670d",
-                "AI \u52a9\u624b"
-            ],
-            "label": "\u667a\u6167\u6821\u56ed\u4e0e\u667a\u80fd\u5e94\u7528",
-            "weight": 6
-        },
-        {
-            "exclude_any": [],
-            "id": "ai-result-notice",
-            "include_all": [],
-            "include_any": [
-                "\u6210\u4ea4\u516c\u544a",
-                "\u4e2d\u6807\u516c\u544a",
-                "\u7ed3\u679c\u516c\u544a"
-            ],
-            "label": "AI \u7c7b\u6210\u4ea4\u4e0e\u4e2d\u6807\u7ed3\u679c",
-            "weight": 3
-        }
-    ],
-    "sources": [
-        {
-            "base_url": "https://example.edu/procurement/",
-            "enabled": true,
-            "id": "demo-university",
-            "name": "\u793a\u4f8b\u5927\u5b66\u91c7\u8d2d\u516c\u544a\uff08\u5408\u6210\u6570\u636e\uff09",
-            "type": "html",
-            "url": "examples/sample_notices.html"
-        }
-    ],
-    "timeout_seconds": 20,
-    "user_agent": "university-procurement-monitor/0.2 (+https://example.org/project)"
+  "request_delay_seconds": 2,
+  "respect_robots": true,
+  "rules": [
+    {
+      "exclude_any": [
+        "模型飞机",
+        "建筑模型",
+        "沙盘模型",
+        "教学模型"
+      ],
+      "id": "ai-model-platform",
+      "include_all": [],
+      "include_any": [
+        "大模型",
+        "大语言模型",
+        "生成式人工智能",
+        "AIGC",
+        "智能体平台",
+        "AI 平台",
+        "人工智能平台",
+        "模型服务",
+        "推理服务"
+      ],
+      "label": "AI 模型与平台",
+      "weight": 12
+    },
+    {
+      "exclude_any": [],
+      "id": "ai-computing",
+      "include_all": [],
+      "include_any": [
+        "算力",
+        "GPU 服务器",
+        "智算中心",
+        "智能计算中心",
+        "算力租赁",
+        "云算力"
+      ],
+      "label": "AI 算力与基础设施",
+      "weight": 10
+    },
+    {
+      "exclude_any": [],
+      "id": "ai-teaching-service",
+      "include_all": [],
+      "include_any": [
+        "AI 教学",
+        "人工智能教学",
+        "AI 通识",
+        "微专业",
+        "AI 课程",
+        "人工智能课程",
+        "AI 实训",
+        "智能助教"
+      ],
+      "label": "AI 教学与微专业服务",
+      "weight": 10
+    },
+    {
+      "id": "ai-content-major",
+      "label": "AI 内容与专业方向",
+      "include_any": [
+        "知识图谱",
+        "智慧课程",
+        "AI 课程建设",
+        "数字教材",
+        "垂类大模型",
+        "垂类模型",
+        "专业领域模型",
+        "AI 助教",
+        "课程智能体",
+        "微专业"
+      ],
+      "include_all": [],
+      "exclude_any": [],
+      "weight": 9
+    },
+    {
+      "exclude_any": [
+        "食堂",
+        "物业",
+        "绿化",
+        "安保"
+      ],
+      "id": "ai-smart-campus",
+      "include_all": [],
+      "include_any": [
+        "智慧校园",
+        "智能问答",
+        "知识库问答",
+        "数字人",
+        "智能客服",
+        "AI 助手"
+      ],
+      "label": "智慧校园与智能应用",
+      "weight": 6
+    },
+    {
+      "exclude_any": [],
+      "id": "ai-result-notice",
+      "include_all": [],
+      "include_any": [
+        "成交公告",
+        "中标公告",
+        "结果公告"
+      ],
+      "label": "AI 类成交与中标结果",
+      "weight": 3
+    }
+  ],
+  "sources": [
+    {
+      "base_url": "https://example.edu/procurement/",
+      "enabled": true,
+      "id": "demo-university",
+      "name": "示例大学采购公告（合成数据）",
+      "type": "html",
+      "url": "examples/sample_notices.html"
+    }
+  ],
+  "timeout_seconds": 20,
+  "user_agent": "university-procurement-monitor/0.2 (+https://example.org/project)"
 }

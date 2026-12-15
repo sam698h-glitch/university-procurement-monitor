@@ -43,6 +43,9 @@ terms into five rules:
 Exclusions remove common false positives such as physical models
 （模型飞机、建筑模型、沙盘模型） and unrelated campus services.
 
+A dated sample of real public notices, with amounts by category, is in
+[ai-procurement-snapshot.md](ai-procurement-snapshot.md).
+
 ## Using the rule pack
 
 Copy the example, replace the synthetic demo source with the public notice

@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- AI procurement snapshot (`docs/ai-procurement-snapshot.md`): a dated,
+  sourced sample of 15 public university AI procurement notices with
+  budget/award amounts by category.
+
 ## 0.2.2 - 2026-12-15
 
 ### Added

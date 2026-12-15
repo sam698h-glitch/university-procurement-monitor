@@ -107,23 +107,6 @@
       ],
       "label": "AI 类成交与中标结果",
       "weight": 3
-    },
-    {
-      "id": "overseas-growth",
-      "label": "跨境与海外增长相关",
-      "include_any": [
-        "跨境电商",
-        "数字贸易",
-        "海外营销",
-        "独立站",
-        "品牌出海",
-        "国际化课程",
-        "境外办学",
-        "技能教学服务"
-      ],
-      "include_all": [],
-      "exclude_any": [],
-      "weight": 8
     }
   ],
   "sources": [

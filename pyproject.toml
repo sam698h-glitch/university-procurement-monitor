@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "university-procurement-monitor"
+version = "0.2.1"
+description = "Monitor public university procurement notices with configurable keyword and fingerprint rules."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+keywords = ["procurement", "university", "monitoring", "rss", "notices"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Office/Business",
+]
+dependencies = []
+
+[project.scripts]
+university-procurement-monitor = "university_procurement_monitor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

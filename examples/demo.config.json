@@ -1,0 +1,75 @@
+{
+  "user_agent": "university-procurement-monitor/0.2 (+https://example.org/project)",
+  "request_delay_seconds": 0,
+  "timeout_seconds": 20,
+  "respect_robots": true,
+  "url_rewrites": [
+    {
+      "from_prefix": "https://example.edu/notices/",
+      "to_prefix": "examples/details/"
+    }
+  ],
+  "sources": [
+    {
+      "id": "demo-university",
+      "name": "示例大学采购公告（合成数据）",
+      "url": "examples/sample_notices.html",
+      "base_url": "https://example.edu/procurement/",
+      "type": "html",
+      "enabled": true
+    },
+    {
+      "id": "demo-feed",
+      "name": "示例学院公告订阅（合成数据）",
+      "url": "examples/sample_feed.xml",
+      "type": "rss",
+      "enabled": true
+    }
+  ],
+  "rules": [
+    {
+      "id": "teaching-service",
+      "label": "教学与实训服务",
+      "include_any": [
+        "教学服务",
+        "实训平台",
+        "技能培训",
+        "课程服务"
+      ],
+      "include_all": [],
+      "exclude_any": [
+        "食堂",
+        "物业",
+        "绿化"
+      ],
+      "weight": 10
+    },
+    {
+      "id": "software-platform",
+      "label": "软件与平台采购",
+      "include_any": [
+        "软件采购",
+        "教学平台",
+        "数据平台",
+        "系统升级"
+      ],
+      "include_all": [],
+      "exclude_any": [
+        "硬件维修"
+      ],
+      "weight": 8
+    },
+    {
+      "id": "result-notice",
+      "label": "成交与中标结果",
+      "include_any": [
+        "成交公告",
+        "中标公告",
+        "结果公告"
+      ],
+      "include_all": [],
+      "exclude_any": [],
+      "weight": 5
+    }
+  ]
+}

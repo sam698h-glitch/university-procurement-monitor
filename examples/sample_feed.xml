@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>示例学院采购公告</title>
+    <link>https://example.edu/procurement/</link>
+    <description>Synthetic demo feed. All names and notices are fictional.</description>
+    <item>
+      <title>示例学院课程服务成交公告</title>
+      <link>https://example.edu/notices/demo-feed-001.html</link>
+      <pubDate>Fri, 09 Jan 2026 09:00:00 +0800</pubDate>
+      <description>合成示例：课程服务项目成交结果公示。</description>
+    </item>
+    <item>
+      <title>示例学院校园绿化养护公告</title>
+      <link>https://example.edu/notices/demo-feed-002.html</link>
+      <pubDate>Sat, 10 Jan 2026 09:00:00 +0800</pubDate>
+      <description>合成示例：与教学服务无关的公告。</description>
+    </item>
+  </channel>
+</rss>

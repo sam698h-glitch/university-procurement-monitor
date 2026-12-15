@@ -2,9 +2,8 @@
 
 A small, reproducible sample of public university AI procurement notices,
 collected on 2026-12-15 to show what the AI rule pack is meant to track.
-This is a search sample, **not a census**: three web searches
-（高校 大模型 平台 采购公告 / 大学 智算中心 算力 采购 中标公告 /
-高校 AI 教学平台 微专业 采购 成交公告）, keeping notices with a stated
+This is a search sample, **not a census**: seven web searches across AI platforms, computing, teaching,
+smart campus, and agent applications, keeping notices with a stated
 budget or award amount. Amounts mix budgets and awards as labelled, in
 10,000 CNY （万元）.
 
@@ -12,14 +11,15 @@ budget or award amount. Amounts mix budgets and awards as labelled, in
 
 | Category | Notices | Total （万元） | Median （万元） | Range （万元） |
 | --- | ---: | ---: | ---: | --- |
-| AI models & platforms | 3 | 140.6 | 49.2 | 32–59.4 |
-| AI computing | 6 | 1,865.0 | 297.1 | 49.5–596.3 |
-| AI teaching & micro-majors | 6 | 1,145.5 | 71.7 | 18–659.9 |
-| **Total** | **15** | **3,151.1** | **60.0** | **18–659.9** |
+| AI models & platforms | 7 | 1,946.5 | 59.4 | 32–1,559.5 |
+| AI computing | 13 | 2,463.4 | 84.0 | 17.4–596.3 |
+| AI teaching & micro-majors | 10 | 2,583.2 | 90.5 | 18–1,074.9 |
+| **Total** | **30** | **6,993.2** | **83.7** | **17.4–1,559.5** |
 
-Computing dominates spend; platform and teaching purchases are smaller but
-more frequent. That split is exactly why the rule pack weights platform
-terms highest for triage while keeping computing as its own rule.
+Doubling the sample more than doubled the total: single integrated
+platform and smart-classroom projects exceed 10 million CNY, while the
+median notice stays under 1 million. Spend is concentrated in a few large
+projects; frequency is in smaller platform, teaching, and GPU purchases.
 
 ## Notices in the sample
 
@@ -68,6 +68,27 @@ terms highest for triage while keeping computing as its own rule.
   <https://jsggzy.jszwfw.gov.cn/jyxx/003004/003004006/20261112/8475819e65994ae7b551256a60a0ef8a.html>
 - Zhengzhou University, digital teaching-management platform, award
   60 万元 — <http://www7.zzu.edu.cn/ztb/info/1129/21249.htm>
+
+## Second wave (same day, four more searches)
+
+- Xinjiang Medical University, high-performance AI integrated platform,
+  award 1,559.53 万元 (platform + computing + agents + digital human).
+- Jiangsu University, intelligent science teaching system, award 97.63 万元.
+- Shenzhen University, virtual-simulation teaching platform with AI
+  modules, award 78.21 万元; AI large-model base platform, budget 97 万元.
+- University of Chinese Academy of Sciences: GPU servers award 295 万元,
+  GPU accelerator award 29.85 万元, smart-classroom AI processing award
+  1,074.91 万元.
+- Wuhan University: GPU acceleration upgrade award 17.41 万元,
+  HPC server award 20.93 万元.
+- Northwestern Polytechnical University, GPU server award 84 万元.
+- Beihang University, GPU cards award 31.6 万元.
+- Nanjing University of Chinese Medicine, GPU server award 119.63 万元.
+- Jiangsu Nursing Vocational College, vertical large model + AI base,
+  budget 96 万元.
+- Central University of Finance and Economics, digital-economy large-model
+  inference/training system, budget 186.94 万元.
+- Tongji University, campus AI agent applications, budget 53.4 万元.
 
 ## Limitations
 
